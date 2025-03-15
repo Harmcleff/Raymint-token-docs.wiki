@@ -1,4 +1,6 @@
-Phase 1: Foundation & MVP (Q1 2024)
+# Roadmap
+
+## Phase 1: Foundation & MVP (Q1 2024)
 
 Develop core token creation and minting features.
 
@@ -8,7 +10,7 @@ Implement IPFS metadata storage via Pinata.
 
 Deploy smart contracts for token creation and distribution.
 
-Phase 2: Feature Expansion (Q2 2024)
+## Phase 2: Feature Expansion (Q2 2024)
 
 Introduce staking and rewards mechanisms.
 
@@ -16,7 +18,7 @@ Enhance user dashboard with transaction history.
 
 Implement security audits and smart contract improvements.
 
-Phase 3: Ecosystem Growth (Q3 2024)
+## Phase 3: Ecosystem Growth (Q3 2024)
 
 Enable cross-chain compatibility.
 
@@ -24,7 +26,7 @@ Develop governance and voting features.
 
 Expand partnerships with DeFi and NFT platforms.
 
-Phase 4: Full-Scale Deployment (Q4 2024 & Beyond)
+## Phase 4: Full-Scale Deployment (Q4 2024 & Beyond)
 
 Launch Raymint DAO for decentralized governance.
 
