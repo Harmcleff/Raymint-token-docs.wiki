@@ -1,4 +1,4 @@
-# Roadmap
+
 
 ## Phase 1: Foundation & MVP (Q1 2024)
 
@@ -42,7 +42,7 @@ Cross-Chain Compatibility
 
 Enhanced Token Governance Features
 
-Conclusion
+## Conclusion
 
 Raymint leverages the power of Solana and IPFS to offer an efficient, scalable, and secure token creation and management platform. With its user-friendly approach, it empowers developers and businesses to launch their tokens with ease.
 
